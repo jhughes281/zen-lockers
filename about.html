@@ -14,37 +14,7 @@
 <meta property="og:image" content="https://zenlockers.com/Pictures/brand/zen-lockers-brand.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=exec2">
-<style>
-.about-hero{padding:140px 40px 64px;max-width:1100px;margin:0 auto;}
-.about-hero .sec-title{font-size:clamp(36px,5vw,60px);}
-.about-hero .sec-body{font-size:16px;max-width:720px;}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:40px;}
-.facts div{background:var(--paper);padding:22px 24px;}
-.facts b{display:block;font-family:var(--display);font-size:24px;font-weight:600;color:var(--brass);}
-.facts span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-top:6px;display:block;}
-.story{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:start;}
-.story p{font-size:15px;color:#44525F;line-height:1.9;font-weight:300;margin-bottom:18px;}
-.story-photo{border:1px solid var(--border);overflow:hidden;}
-.story-photo img{width:100%;display:block;}
-.story-photo figcaption{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);padding:10px 0 0;}
-.do-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);margin-top:40px;}
-.do{background:var(--paper);padding:28px 26px;}
-.do h3{font-size:14px;font-weight:500;margin-bottom:8px;}
-.do p{font-size:13px;color:var(--text-muted);font-weight:300;line-height:1.75;}
-.do.no h3{color:var(--text-muted);}
-.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);margin-top:40px;}
-.team-card{background:var(--paper);padding:34px 30px;}
-.team-name{font-family:var(--display);font-size:28px;font-weight:400;color:#10202F;}
-.team-role{color:var(--patina);font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:6px;}
-.team-bio{color:#44525F;font-size:14px;line-height:1.75;margin-top:16px;font-weight:300;}
-.team-link{display:inline-block;margin-top:16px;color:var(--patina);font-size:12px;letter-spacing:.08em;text-decoration:none;}
-.team-link:hover{color:#10202F;}
-.stage{border:1px solid rgba(201,168,76,0.35);background:rgba(201,168,76,0.05);padding:26px 30px;margin-top:40px;}
-.stage h3{font-family:var(--display);font-size:24px;font-weight:400;margin-bottom:10px;}
-.stage p{font-size:14px;color:#44525F;line-height:1.8;font-weight:300;}
-@media(max-width:900px){.about-hero{padding:110px 20px 48px;}.facts{grid-template-columns:1fr 1fr;}.story,.do-grid,.team-grid{grid-template-columns:1fr;}}
-</style>
+<link rel="stylesheet" href="css/site.css?v=exec3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -137,81 +107,111 @@
 </nav>
 <script>function toggleMobileMenu(){var m=document.getElementById('mobileMenu');var b=document.querySelector('.menu-toggle');if(m){m.classList.toggle('open');if(b)b.setAttribute('aria-expanded',m.classList.contains('open'));}}</script>
 
-<div class="page-section active">
-  <div class="about-hero">
-    <p class="sec-label">About Zen Lockers</p>
-    <h1 class="sec-title">A locker company started <em>from the driver's seat</em></h1>
-    <p class="sec-body">Zen Lockers is a Houston company that quotes, installs, and services smart parcel and food-pickup lockers for apartment communities, restaurants, and workplaces. We were founded in 2025 by a working delivery driver who was tired of watching packages disappear from doorsteps, and we've kept the business deliberately simple: commercial-grade hardware from certified manufacturers, installed and supported by the people you actually talk to.</p>
-    <div class="facts">
-      <div><b>Houston, TX</b><span>Headquartered &amp; serviced</span></div>
-      <div><b>2025</b><span>Founded</span></div>
-      <div><b>Greater Houston</b><span>Service area</span></div>
-      <div><b>2</b><span>Principals on every job</span></div>
-    </div>
-  </div>
+<main class="page-section active">
 
-  <div class="content-section reveal">
-    <div class="story">
-      <figure class="story-photo">
-        <img src="https://www.alfa3.eu/editor/image/banner_pool/22/sestava-amsterdam-alfabox-prime-flex-lite-2-2_filename_22.jpg" alt="alfaBOX outdoor parcel lockers by ALFA 3" width="2000" height="851">
-        <figcaption>alfaBOX outdoor parcel lockers, the hardware we quote and install. Photo: ALFA 3.</figcaption>
+  <header class="ph">
+    <div class="shell">
+      <div class="ph-grid">
+        <div>
+          <span class="kicker">About Zen Lockers</span>
+          <h1>A locker company started from the driver's seat.</h1>
+        </div>
+        <div>
+          <p class="ph-lede">Zen Lockers is a Houston company that quotes, installs, and services smart parcel and food-pickup lockers for apartment communities, restaurants, and workplaces. It was founded in 2025 by a working delivery driver who was tired of watching packages disappear from doorsteps.</p>
+          <div class="ph-actions">
+            <a href="contact.html" class="btn-primary">Request a quote</a>
+            <a href="tel:8327242007" class="btn-outline">Call 832 724 2007</a>
+          </div>
+        </div>
+      </div>
+      <dl class="ledger">
+        <div><dt>Based</dt><dd>Houston, Texas</dd></div>
+        <div><dt>Founded</dt><dd>2025</dd></div>
+        <div><dt>Service area</dt><dd><a href="service-area.html">Greater Houston</a></dd></div>
+        <div><dt>Team</dt><dd>Two principals on every job</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <section class="band">
+    <div class="shell story">
+      <figure>
+        <img src="https://www.alfa3.eu/editor/image/banner_pool/22/sestava-amsterdam-alfabox-prime-flex-lite-2-2_filename_22.jpg" alt="alfaBOX outdoor parcel lockers by ALFA 3" width="2000" height="851" style="aspect-ratio:4/3;object-fit:cover;">
+        <figcaption class="fig-cap">alfaBOX outdoor parcel lockers, the hardware we quote and install · Photo: ALFA 3</figcaption>
       </figure>
-      <div>
-        <p class="sec-label">Why We Exist</p>
-        <p>Our founder delivers packages for a national carrier. Every shift he sees the same thing: a parcel left in the open, a delivery photo taken, and thirty seconds later nothing on the step. He has been met at the curb by people asking for packages that weren't theirs. The "delivered" photo is the only record anyone has of what happened.</p>
+      <div class="prose">
+        <span class="kicker">Why we exist</span>
+        <h2 class="band-h">The "delivered" photo is the only record anyone has.</h2>
+        <p>Our founder delivers packages for a national carrier. Every shift he sees the same thing: a parcel left in the open, a delivery photo taken, and thirty seconds later nothing on the step. He has been met at the curb by people asking for packages that weren't theirs.</p>
         <p>A smart locker fixes the problem at the exact moment it happens. The courier opens a door, sets the package inside, and the door locks. The resident gets a code. Nobody else can open it, and every open is logged with a time and an ID. It is a small piece of hardware that removes an entire category of complaint from a property manager's week.</p>
-        <p>We started Zen Lockers to put that hardware into Houston buildings — and to be the local company that answers when a door sticks or a screen goes dark, instead of a national call center.</p>
+        <p>We started Zen Lockers to put that hardware into Houston buildings, and to be the local company that answers when a door sticks or a screen goes dark, instead of a national call center.</p>
       </div>
-    </div>
-  </div>
-
-  <div class="divider"></div>
-
-  <div class="content-section reveal">
-    <p class="sec-label">What We Do &mdash; and Don't</p>
-    <h2 class="sec-title">Plain about <em>our role</em></h2>
-    <div class="do-grid">
-      <div class="do"><h3>We quote and design</h3><p>Site walk, door-mix recommendation, placement drawing, power and network check, and a fixed price with hardware, installation, and software itemized.</p></div>
-      <div class="do"><h3>We install and configure</h3><p>Delivery, assembly, anchoring, software setup, carrier and resident onboarding. We stay until the first packages go in.</p></div>
-      <div class="do"><h3>We service locally</h3><p>Support from Houston. If something fails, you call the person who installed it and they come out.</p></div>
-      <div class="do no"><h3>We don't manufacture</h3><p>Our parcel, delivery, key, and wardrobe lockers come from ALFA 3, a European locker manufacturer. Food lockers and vending come from established U.S. brands. Certifications belong to the manufacturer and the product line, and we confirm in writing which apply to your order. The install and the service are ours.</p></div>
-    </div>
-    <div class="stage">
-      <h3>Where we are today</h3>
-      <p>Zen Lockers is an early-stage company. Our first vending placement is live at a Houston property, and we are actively quoting our first Houston locker installations for 2026, and we are open to conversations with property owners, operators, and investors who want a local locker partner rather than a national vendor. If you'd like references, specifications, or vendor documents (W-9, certificate of insurance), ask — we'll send what we have and tell you plainly what we don't yet have.</p>
-    </div>
-  </div>
-
-  <div class="divider"></div>
-
-  <div class="content-section reveal">
-    <p class="sec-label">Who You'll Work With</p>
-    <h2 class="sec-title">Two people, <em>one standard</em></h2>
-    <div class="team-grid">
-      <div class="team-card">
-        <p class="team-name">Jay Hughes</p>
-        <p class="team-role">Founder &middot; Operations &amp; Client Partnerships</p>
-        <p class="team-bio">Jay runs the business end to end — quotes, site walks, logistics, and installs — and is the person who answers the phone. He still delivers packages for a national carrier, which is where the company came from and why the pitch is short.</p>
-        <a class="team-link" href="mailto:Jay.Hughes@zenlockers.com">Jay.Hughes@zenlockers.com →</a>
-      </div>
-      <div class="team-card">
-        <p class="team-name">Craig Knox</p>
-        <p class="team-role">Technical Director &middot; Hardware &amp; Software</p>
-        <p class="team-bio">Craig owns the technical side: locker hardware, software configuration, network and POS integration, and the systems that keep every installation connected and reporting.</p>
-        <a class="team-link" href="mailto:craig.knox@zenlockers.com">craig.knox@zenlockers.com →</a>
-      </div>
-    </div>
-  </div>
-
-  <section class="cta-section reveal">
-    <h2 class="cta-title">Talk to the people<br>who'll do the install</h2>
-    <p class="cta-sub">Reply within one business day. No sales funnel between you and us.</p>
-    <div class="cta-btns">
-      <a href="contact.html" class="btn-primary">Request a Quote →</a>
-      <a href="tel:8327242007" class="btn-outline">Call 832 724 2007</a>
     </div>
   </section>
-</div>
+
+  <section class="band white">
+    <div class="shell">
+      <div class="band-head">
+        <div>
+          <span class="kicker">What we do, and don't</span>
+          <h2>Plain about our role.</h2>
+        </div>
+        <p>We have kept the business deliberately simple: commercial-grade hardware from certified manufacturers, installed and supported by the people you actually talk to.</p>
+      </div>
+      <div class="terms cols2">
+        <div><h3>We quote and design</h3><p>Site walk, door-mix recommendation, placement drawing, power and network check, and a fixed price with hardware, installation, and software itemized.</p></div>
+        <div><h3>We install and configure</h3><p>Delivery, assembly, anchoring, software setup, carrier and resident onboarding. We stay until the first packages go in.</p></div>
+        <div><h3>We service locally</h3><p>Support from Houston. If something fails, you call the person who installed it and they come out.</p></div>
+        <div><h3>We don't manufacture</h3><p>Our parcel, delivery, key, and wardrobe lockers come from ALFA 3, a European locker manufacturer. Food lockers and vending come from established U.S. brands. Certifications belong to the manufacturer and the product line, and we confirm in writing which apply to your order. The install and the service are ours.</p></div>
+      </div>
+      <div class="panel lead" style="margin-top:40px;">
+        <span class="kicker">Where we are today</span>
+        <h3>An early-stage company, and open about it.</h3>
+        <p style="margin:0;max-width:78ch;">Our first vending placement is live at a Houston property, and we are quoting our first Houston locker installations. We are open to conversations with property owners, operators, and investors who want a local locker partner rather than a national vendor. If you'd like references, specifications, or vendor documents (W-9, certificate of insurance), ask. We'll send what we have and tell you plainly what we don't yet have.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell">
+      <div class="band-head">
+        <div>
+          <span class="kicker">Who you'll work with</span>
+          <h2>Two people, one standard.</h2>
+        </div>
+        <p>There is no sales team between you and the people who do the work.</p>
+      </div>
+      <div class="duo">
+        <div class="panel person">
+          <h3>Jay Hughes</h3>
+          <p class="role">Founder · Operations &amp; client partnerships</p>
+          <p>Jay runs the business end to end: quotes, site walks, logistics, and installs. He is the person who answers the phone. He still delivers packages for a national carrier, which is where the company came from and why the pitch is short.</p>
+          <a href="mailto:Jay.Hughes@zenlockers.com">Jay.Hughes@zenlockers.com</a>
+        </div>
+        <div class="panel person">
+          <h3>Craig Knox</h3>
+          <p class="role">Technical director · Hardware &amp; software</p>
+          <p>Craig owns the technical side: locker hardware, software configuration, network and POS integration, and the systems that keep every installation connected and reporting.</p>
+          <a href="mailto:craig.knox@zenlockers.com">craig.knox@zenlockers.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="shell close-grid">
+      <h2>Talk to the people who'll do the install.</h2>
+      <div>
+        <p>We reply within one business day. No sales funnel between you and us.</p>
+        <div class="ph-actions">
+          <a href="contact.html" class="btn-primary">Request a quote</a>
+          <a href="tel:8327242007" class="btn-outline">Call 832 724 2007</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
 <footer>
 <div class="footer-main">
 <div class="footer-brand">

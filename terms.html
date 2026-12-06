@@ -8,30 +8,102 @@
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://zenlockers.com/terms.html">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--display:'Newsreader',Georgia,serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--body);background:#F4F6F8;color:#10202F;line-height:1.7}
-.top{border-bottom:1px solid #D5DCE4;padding:20px 40px}
-.top a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#10202F;font-family:var(--display);font-size:22px;letter-spacing:.08em}
-.top a span{color:#1E3A5F}
-main{max-width:760px;margin:0 auto;padding:64px 24px 96px}
-h1{font-family:var(--display);font-size:40px;font-weight:600;margin-bottom:8px}
-.updated{color:#8A96A8;font-size:13px;margin-bottom:40px}
-h2{font-size:18px;font-weight:600;color:#1E3A5F;margin:36px 0 12px}
-p,li{color:#44525F;font-size:15px;margin-bottom:14px}
-ul{padding-left:22px;margin-bottom:14px}
-a{color:#1E3A5F}
-.back{display:inline-block;margin-top:48px;color:#1E3A5F;text-decoration:none;font-size:14px}
-</style>
+<link rel="stylesheet" href="css/site.css?v=exec3">
 </head>
 <body>
-<div class="top"><a href="index.html">ZEN <span>LOCKERS</span></a></div>
-<main>
-<h1>Terms of Service</h1>
-<p class="updated">Last updated: August 9, 2026</p>
+<nav>
+  <a class="nav-logo" href="index.html">
+    <svg width="38" height="38" viewBox="0 0 152 152" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g transform="translate(76 76)">
+        <circle cx="0" cy="0" r="66" fill="none" stroke="#E4C98F" stroke-width="8"/>
+        <circle cx="0" cy="0" r="60" fill="#ffffff"/>
+        <path fill="#1e3a5f" d="M0,-60 a60,60 0 0 1 0,120 a30,30 0 0 1 0,-60 a30,30 0 0 0 0,-60 z"/>
+        <g fill="#1e3a5f">
+          <circle cx="0" cy="-32" r="7"/>
+          <path d="M-3.5,-28 L3.5,-28 L6.5,-15 L-6.5,-15 z"/>
+        </g>
+        <rect x="-9" y="26" width="18" height="9" rx="4.5" fill="#e4c98f"/>
+      </g>
+    </svg>
+    <div>
+      <div class="nav-logo-text">ZEN <span>LOCKERS</span></div>
+      <div class="nav-logo-sub">Package Pickup, Peace of Mind</div>
+    </div>
+  </a>
+  <div class="nav-links">
+    <div class="nav-item">
+      <a class="nav-link" href="parcel-lockers.html" data-nav="lockers">Lockers <span class="arrow">▾</span></a>
+      <div class="dropdown">
+        <a class="dropdown-item" href="parcel-lockers.html"><span class="dropdown-dot"></span>Outdoor Parcel Lockers</a>
+        <a class="dropdown-item" href="indoor-delivery-boxes.html"><span class="dropdown-dot"></span>Indoor Delivery Boxes</a>
+        <a class="dropdown-item" href="key-boxes.html"><span class="dropdown-dot"></span>Smart Key Boxes</a>
+        <a class="dropdown-item" href="wardrobe-lockers.html"><span class="dropdown-dot"></span>Smart Wardrobe Lockers</a>
+        <a class="dropdown-item" href="food-lockers.html"><span class="dropdown-dot"></span>Food &amp; Restaurant Lockers</a>
+        <a class="dropdown-item" href="sports-lockers.html"><span class="dropdown-dot"></span>Sports Rental Lockers</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a class="nav-link" href="vending.html" data-nav="services">Property Services <span class="arrow">▾</span></a>
+      <div class="dropdown">
+        <a class="dropdown-item" href="vending.html"><span class="dropdown-dot"></span>Vending Placement</a>
+        <a class="dropdown-item" href="trash-runners.html"><span class="dropdown-dot"></span>Valet Trash Service</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a class="nav-link" href="markets.html" data-nav="markets">Who We Serve <span class="arrow">▾</span></a>
+      <div class="dropdown">
+        <a class="dropdown-item" href="property-managers.html"><span class="dropdown-dot"></span>Apartments &amp; Property Managers</a>
+        <a class="dropdown-item" href="markets.html#food"><span class="dropdown-dot"></span>Restaurants &amp; Food Service</a>
+        <a class="dropdown-item" href="markets.html#corporate"><span class="dropdown-dot"></span>Offices &amp; Industrial</a>
+      </div>
+    </div>
+    <div class="nav-item"><a class="nav-link" href="enterprise-badge.html" data-nav="enterprise">Enterprise</a></div>
+    <div class="nav-item"><a class="nav-link" href="how-it-works.html" data-nav="how">How It Works</a></div>
+    <div class="nav-item"><a class="nav-link" href="about.html" data-nav="about">About</a></div>
+  </div>
+  <a href="contact.html" class="nav-cta">Request a Quote</a>
+  <button class="menu-toggle" onclick="toggleMobileMenu()" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <div class="mobile-menu" id="mobileMenu">
+    <a class="mm-link" href="parcel-lockers.html">Outdoor Parcel Lockers</a>
+    <a class="mm-link" href="indoor-delivery-boxes.html">Indoor Delivery Boxes</a>
+    <a class="mm-link" href="key-boxes.html">Smart Key Boxes</a>
+    <a class="mm-link" href="wardrobe-lockers.html">Smart Wardrobe Lockers</a>
+    <a class="mm-link" href="food-lockers.html">Food &amp; Restaurant Lockers</a>
+    <a class="mm-link" href="sports-lockers.html">Sports Rental Lockers</a>
+    <a class="mm-link" href="vending.html">Vending &amp; Valet Trash</a>
+    <a class="mm-link" href="property-managers.html">For Property Managers</a>
+    <a class="mm-link" href="markets.html">Who We Serve</a>
+    <a class="mm-link" href="enterprise-badge.html">Enterprise</a>
+    <a class="mm-link" href="how-it-works.html">How It Works</a>
+    <a class="mm-link" href="about.html">About</a>
+    <a class="mm-link mm-cta" href="contact.html">Request a Quote</a>
+  </div>
+</nav>
+<script>function toggleMobileMenu(){var m=document.getElementById('mobileMenu');var b=document.querySelector('.menu-toggle');if(m){m.classList.toggle('open');if(b)b.setAttribute('aria-expanded',m.classList.contains('open'));}}</script>
 
+<main class="page-section active">
+
+  <header class="ph">
+    <div class="shell">
+      <div class="ph-grid">
+        <div>
+          <span class="kicker">Terms</span>
+          <h1>Terms of Service</h1>
+        </div>
+        <div>
+          <p class="ph-lede">The terms that apply to using this website.</p>
+          <p class="fineprint">Last updated: August 9, 2026</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="band white">
+    <div class="shell">
+      <div class="legal">
 <h2>About this website</h2>
 <p>zenlockers.com is operated by Zen Lockers ("we," "us"). By using this site you agree to these terms.</p>
 
@@ -56,8 +128,31 @@ a{color:#1E3A5F}
 <h2>Contact</h2>
 <p>Zen Lockers<br>3050 Post Oak Blvd, Suite 510-U60, Houston, TX 77056<br>
 <a href="mailto:Jay.Hughes@zenlockers.com">Jay.Hughes@zenlockers.com</a> · 832&nbsp;724&nbsp;2007</p>
-
-<a class="back" href="index.html">&larr; Back to Zen Lockers</a>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer>
+<div class="footer-main">
+<div class="footer-brand">
+<div class="footer-logo"><svg width="28" height="36" viewBox="0 0 28 36" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="2" y="0" width="24" height="34" rx="2" fill="none" stroke="#E4C98F" stroke-width="1.5"/><rect x="5" y="3" width="7" height="6" rx="1" fill="#1E3A5F"/><rect x="15" y="3" width="7" height="6" rx="1" fill="rgba(30,58,95,0.35)"/><rect x="5" y="12" width="7" height="6" rx="1" fill="rgba(30,58,95,0.35)"/><rect x="15" y="12" width="7" height="6" rx="1" fill="rgba(30,58,95,0.35)"/><rect x="5" y="21" width="17" height="4" rx="1" fill="rgba(30,58,95,0.35)"/><rect x="5" y="28" width="17" height="3" rx="1" fill="rgba(30,58,95,0.08)"/></svg></div>
+<div style="margin-top:10px;"><div style="font-family:var(--display);font-size:21px;font-weight:600;letter-spacing:0.06em;color:#F4F6F8;">ZEN <span style="color:#E4C98F;">LOCKERS</span></div><div style="font-size:9px;letter-spacing:0.2em;color:#516071;margin-top:2px;">PACKAGE PICKUP, PEACE OF MIND</div></div>
+<p class="footer-tagline">Smart parcel lockers and property equipment for Houston &mdash; quoted, installed, and supported locally.</p>
+<div class="footer-social"><a href="mailto:Jay.Hughes@zenlockers.com" title="Email">@</a><a href="tel:8327242007" title="Call">&#9742;</a><a href="https://www.linkedin.com/in/jayhughes-zenlockers/" title="LinkedIn" target="_blank" rel="noopener">in</a><a href="https://www.instagram.com/zenlockers/" title="Instagram" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.8" cy="6.2" r="1.3" fill="currentColor" stroke="none"/></svg></a></div>
+</div>
+<div class="footer-cols">
+<div class="footer-col"><h4>Lockers</h4><ul><li><a href="parcel-lockers.html">Outdoor Parcel Lockers</a></li><li><a href="indoor-delivery-boxes.html">Indoor Delivery Boxes</a></li><li><a href="key-boxes.html">Smart Key Boxes</a></li><li><a href="wardrobe-lockers.html">Smart Wardrobe Lockers</a></li><li><a href="food-lockers.html">Food &amp; Restaurant Lockers</a></li><li><a href="sports-lockers.html">Sports Rental Lockers</a></li></ul></div>
+<div class="footer-col"><h4>Who We Serve</h4><ul><li><a href="property-managers.html">Apartments &amp; Property Managers</a></li><li><a href="markets.html#food">Restaurants &amp; Food Service</a></li><li><a href="markets.html#corporate">Offices &amp; Industrial</a></li><li><a href="markets.html">All Markets</a></li></ul></div>
+<div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Zen Lockers</a></li><li><a href="how-it-works.html">How It Works</a></li><li><a href="faq.html">Common Questions</a></li><li><a href="service-area.html">Service Area</a></li><li><a href="vending.html">Vending Placement</a></li><li><a href="trash-runners.html">Valet Trash Service</a></li><li><a href="contact.html">Request a Quote</a></li></ul></div>
+<div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:Jay.Hughes@zenlockers.com">Jay.Hughes@zenlockers.com</a></li><li><a href="tel:8327242007">832 724 2007</a></li><li><span>3050 Post Oak Blvd, Suite 510-U60<br>Houston, TX 77056</span></li></ul></div>
+</div>
+</div>
+<div class="footer-bottom">
+<p class="footer-copy">&copy; 2026 Zen Lockers &middot; Houston, TX &middot; 832 724 2007</p>
+<div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
+</div>
+</footer>
+<script src="js/analytics.js" defer></script>
 </body>
 </html>

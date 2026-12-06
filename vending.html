@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://zenlockers.com/vending-install.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=exec2">
+<link rel="stylesheet" href="css/site.css?v=exec3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -68,20 +68,6 @@
   ]
 }
 </script>
-<style>
-.buy-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px;}
-.buy-item{border:1px solid var(--line);border-radius:4px;padding:18px 20px;background:var(--card);}
-.buy-item h3{font-family:var(--display);font-size:15px;font-weight:800;margin:0 0 6px;color:var(--ink);}
-.buy-item p{margin:0;font-size:13.5px;line-height:1.65;color:var(--slate);}
-@media(max-width:600px){.buy-grid{grid-template-columns:1fr;}}
-</style>
-<style>
-.brand-split{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center;}
-.brand-split figure{margin:0;border-radius:4px;overflow:hidden;border:1px solid var(--line);background:var(--tint);}
-.brand-split img{display:block;width:100%;height:auto;}
-.brand-note{font-size:12px;color:var(--slate);margin-top:12px;line-height:1.6;}
-@media(max-width:900px){.brand-split{grid-template-columns:1fr;}}
-</style>
 </head>
 <body>
 <nav>
@@ -154,190 +140,216 @@
 </nav>
 <script>function toggleMobileMenu(){var m=document.getElementById('mobileMenu');if(m)m.classList.toggle('open');}</script>
 
-<div class="page-section active">
-  <div class="content-section">
-<style>
-.vending-intro{text-align:center;margin-bottom:48px;}
-.vending-intro p{color:#44525F;font-size:15px;max-width:700px;margin:12px auto 0;}
-.vendor-section{margin-bottom:56px;}
-.vendor-header{display:flex;align-items:center;gap:16px;margin-bottom:28px;padding-bottom:16px;border-bottom:1px solid #D5DCE4;}
-.vendor-badge{padding:4px 12px;border-radius:4px;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;font-weight:700;}
-.vendor-badge.ai{background:rgba(30,58,95,0.08);color:#1E3A5F;border:1px solid rgba(30,58,95,0.35);}
-.vendor-badge.premium{background:rgba(201,168,76,0.15);color:#C9A84C;border:1px solid rgba(201,168,76,0.3);}
-.vendor-badge.classic{background:#D5DCE4;color:#44525F;border:1px solid #D5DCE4;}
-.vendor-name{font-size:20px;font-weight:600;color:#10202F;}
-.vendor-tagline{font-size:13px;color:#516071;margin-left:auto;}
-.vend-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;}
-.vend-card{background:#FFFFFF;border:1px solid #D5DCE4;border-radius:4px;overflow:hidden;transition:transform 0.2s,border-color 0.2s;display:flex;flex-direction:column;}
-.vend-card:hover{transform:translateY(-3px);border-color:rgba(30,58,95,0.35);}
-.vend-card-img{height:200px;overflow:hidden;background:rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center;}
-.vend-card-img img{width:100%;height:100%;object-fit:contain;padding:12px;box-sizing:border-box;}
-.vend-card-body{padding:18px;flex:1;display:flex;flex-direction:column;}
-.vend-card-brand{font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:#1E3A5F;margin-bottom:6px;font-weight:600;}
-.vend-card-name{font-size:15px;font-weight:600;color:#10202F;margin-bottom:8px;line-height:1.3;}
-.vend-card-desc{font-size:12px;color:#516071;line-height:1.6;flex:1;}
-.vend-card-specs{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px;}
-.vend-spec{background:#FFFFFF;border-radius:4px;padding:3px 8px;font-size:10px;color:#516071;letter-spacing:0.04em;}
-.vend-card-footer{padding:12px 18px;border-top:1px solid #FFFFFF;display:flex;justify-content:space-between;align-items:center;}
-.vend-price{font-size:13px;font-weight:700;color:#1E3A5F;}
-.vend-cta{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#516071;transition:color 0.2s;cursor:pointer;text-decoration:none;}
-.vend-cta:hover{color:#1E3A5F;}
-@media(max-width:600px){.vend-grid{grid-template-columns:1fr;}.vendor-tagline{display:none;}}
-</style>
+<main class="page-section active">
 
-<div class="vending-intro">
-  <p class="sec-label">OUR VENDING MACHINES</p>
-  <h1 class="sec-title">Vending Placement for <em style="color:#1E3A5F;font-style:italic;">Your Property</em></h1>
-  <p>An add-on for properties we already serve with lockers. <strong style="color:#10202F;font-weight:500;">How placement works:</strong> we supply the machine, handle delivery and setup, and keep it stocked and serviced — the property provides the spot and the outlet. Pick a machine type below and request placement; we'll confirm fit and terms for your traffic.</p>
-</div>
+  <header class="ph">
+    <div class="shell">
+      <div class="ph-grid">
+        <div>
+          <span class="kicker">Vending placement</span>
+          <h1>Vending placement for your property.</h1>
+        </div>
+        <div>
+          <p class="ph-lede">An add-on for properties we already serve with lockers. We supply the machine, handle delivery and setup, and keep it stocked and serviced. The property provides the spot and the outlet.</p>
+          <div class="ph-actions">
+            <a href="contact.html" class="btn-primary">Request placement</a>
+            <a href="#machines" class="btn-outline">See the machines</a>
+          </div>
+        </div>
+      </div>
+      <dl class="ledger">
+        <div><dt>We supply</dt><dd>The machine, delivery, and setup</dd></div>
+        <div><dt>We maintain</dt><dd>Stocking and service</dd></div>
+        <div><dt>You provide</dt><dd>The spot and an outlet</dd></div>
+        <div><dt>Terms</dt><dd>Agreed in writing before placement</dd></div>
+      </dl>
+    </div>
+  </header>
 
-<div style="display:flex;gap:24px;align-items:center;background:rgba(30,58,95,0.08);border:1px solid rgba(30,58,95,0.35);border-radius:4px;padding:20px;margin-bottom:48px;flex-wrap:wrap;"><img src="vending-install.jpg" alt="Zen Lockers AI smart-checkout cooler installed at a Houston property" style="width:210px;height:auto;max-width:100%;border-radius:4px;display:block;flex-shrink:0;" width="824" height="1100"><div style="flex:1;min-width:240px;"><div style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#1E3A5F;font-weight:700;margin-bottom:8px;">Now Installed</div><div style="font-family:var(--display);font-size:25px;color:#10202F;margin-bottom:8px;">See it in action</div><p style="font-size:13px;color:#516071;line-height:1.7;margin:0;">One of our AI smart-checkout coolers, live at a Houston property &mdash; tap to pay, grab, and go. Stocked with snacks and cold drinks, zero staffing required.</p></div></div>
-<!-- HAHA AI Vending -->
-<div class="vendor-section">
-  <div class="vendor-header">
-    <span class="vendor-name">AI Smart-Checkout Machines</span>
-  </div>
-  <div class="vend-grid">
-    <div class="vend-card">
-      <div class="vend-card-img"><img src="images/vend-haha-max-620.webp" alt="HAHA Max 620 AI Vending Machine" loading="lazy" width="1103" height="2560"/></div>
+  <section class="band white">
+    <div class="shell installed">
+      <figure><img src="vending-install.jpg" alt="Zen Lockers AI smart-checkout cooler installed at a Houston property" width="824" height="1100"></figure>
+      <div>
+        <span class="kicker">Now installed</span>
+        <h2 class="band-h">Our first placement is live in Houston.</h2>
+        <p class="band-lede">One of our AI smart-checkout coolers, running at a Houston property. Residents tap to pay, open the door, and take what they want. It is stocked with snacks and cold drinks, and nobody has to staff it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="machines">
+    <div class="shell">
+      <div class="band-head">
+        <div>
+          <span class="kicker">Machine type 1</span>
+          <h2>AI smart-checkout machines.</h2>
+        </div>
+        <p>Tap to pay, open the door, and take your items. The machine works out what was taken and charges for it. Pick a type and request placement, and we confirm fit and terms for your traffic.</p>
+      </div>
+      <div class="vend-grid">
+        <div class="vend-card">
+      <div class="vend-card-img"><img src="images/vend-haha-max-620.webp" alt="HAHA Max 620 AI Vending Machine" loading="lazy" width="1103" height="2560"></div>
       <div class="vend-card-body">
-        <div class="vend-card-name">Max 620</div>
-        <div class="vend-card-desc">Full-size AI combo vending machine with 6 shelves and 24/7 smart checkout. Tap, grab, and go — no buttons, no jams.</div>
+        <h3 class="vend-card-name">Max 620</h3>
+        <p class="vend-card-desc">Full-size AI combo vending machine with 6 shelves and 24/7 smart checkout. Tap, grab, and go — no buttons, no jams.</p>
         <div class="vend-card-specs"><span class="vend-spec">~420 bottles</span><span class="vend-spec">6 shelves</span><span class="vend-spec">AI Vision</span><span class="vend-spec">24/7</span></div>
       </div>
-      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement →</a></div>
+      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div>
     </div>
-    <div class="vend-card">
-      <div class="vend-card-img"><img src="images/vend-haha-max-620s.webp" alt="HAHA Max 620S AI Vending Machine" loading="lazy" width="1102" height="2560"/></div>
+        <div class="vend-card">
+      <div class="vend-card-img"><img src="images/vend-haha-max-620s.webp" alt="HAHA Max 620S AI Vending Machine" loading="lazy" width="1102" height="2560"></div>
       <div class="vend-card-body">
-        <div class="vend-card-name">Max 620S</div>
-        <div class="vend-card-desc">Slim-profile version of the Max 620 — fits elevators and narrow corridors while maintaining full capacity and AI checkout.</div>
+        <h3 class="vend-card-name">Max 620S</h3>
+        <p class="vend-card-desc">Slim-profile version of the Max 620 — fits elevators and narrow corridors while maintaining full capacity and AI checkout.</p>
         <div class="vend-card-specs"><span class="vend-spec">~420 bottles</span><span class="vend-spec">Slim Chassis</span><span class="vend-spec">Cloud Control</span></div>
       </div>
-      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement →</a></div>
+      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div>
     </div>
-    <div class="vend-card">
-      <div class="vend-card-img"><img src="images/vend-haha-ultra-1200.webp" alt="HAHA Ultra 1200 AI Vending Machine" loading="lazy" width="1992" height="2560"/></div>
+        <div class="vend-card">
+      <div class="vend-card-img"><img src="images/vend-haha-ultra-1200.webp" alt="HAHA Ultra 1200 AI Vending Machine" loading="lazy" width="1992" height="2560"></div>
       <div class="vend-card-body">
-        <div class="vend-card-name">Ultra 1200</div>
-        <div class="vend-card-desc">High-volume double-wide AI vending machine with 12 shelves. Ideal for busy corporate campuses and high-traffic lobbies.</div>
+        <h3 class="vend-card-name">Ultra 1200</h3>
+        <p class="vend-card-desc">High-volume double-wide AI vending machine with 12 shelves. Ideal for busy corporate campuses and high-traffic lobbies.</p>
         <div class="vend-card-specs"><span class="vend-spec">~756 bottles</span><span class="vend-spec">12 shelves</span><span class="vend-spec">High Volume</span></div>
       </div>
-      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement →</a></div>
+      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div>
     </div>
-    <div class="vend-card">
-      <div class="vend-card-img"><img src="images/vend-haha-mini-360.webp" alt="HAHA Mini 360 AI Vending Machine" loading="lazy" width="1103" height="2560"/></div>
+        <div class="vend-card">
+      <div class="vend-card-img"><img src="images/vend-haha-mini-360.webp" alt="HAHA Mini 360 AI Vending Machine" loading="lazy" width="1103" height="2560"></div>
       <div class="vend-card-body">
-        <div class="vend-card-name">Mini 360</div>
-        <div class="vend-card-desc">Compact AI vending machine perfect for smaller spaces — apartment laundry rooms, break rooms, or boutique hotel lobbies.</div>
+        <h3 class="vend-card-name">Mini 360</h3>
+        <p class="vend-card-desc">Compact AI vending machine perfect for smaller spaces — apartment laundry rooms, break rooms, or boutique hotel lobbies.</p>
         <div class="vend-card-specs"><span class="vend-spec">~252 bottles</span><span class="vend-spec">Compact</span><span class="vend-spec">AI Vision</span></div>
       </div>
-      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement →</a></div>
+      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div>
     </div>
-    <div class="vend-card">
-      <div class="vend-card-img"><img src="images/vend-haha-pro-542.webp" alt="HAHA Pro 542 AI Vending Machine" loading="lazy" width="1102" height="2560"/></div>
+        <div class="vend-card">
+      <div class="vend-card-img"><img src="images/vend-haha-pro-542.webp" alt="HAHA Pro 542 AI Vending Machine" loading="lazy" width="1102" height="2560"></div>
       <div class="vend-card-body">
-        <div class="vend-card-name">Pro 542</div>
-        <div class="vend-card-desc">Mid-size AI vending machine with a professional finish — ideal for corporate offices and upscale multifamily properties.</div>
+        <h3 class="vend-card-name">Pro 542</h3>
+        <p class="vend-card-desc">Mid-size AI vending machine with a professional finish — ideal for corporate offices and upscale multifamily properties.</p>
         <div class="vend-card-specs"><span class="vend-spec">~378 bottles</span><span class="vend-spec">6 shelves</span><span class="vend-spec">Remote Mgmt</span></div>
       </div>
-      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement →</a></div>
+      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div>
     </div>
-    <div class="vend-card">
-      <div class="vend-card-img"><img src="images/vend-haha-freezer-550.webp" alt="HAHA Freezer 550 AI Vending Machine" loading="lazy" width="1103" height="2560"/></div>
+        <div class="vend-card">
+      <div class="vend-card-img"><img src="images/vend-haha-freezer-550.webp" alt="HAHA Freezer 550 AI Vending Machine" loading="lazy" width="1103" height="2560"></div>
       <div class="vend-card-body">
-        <div class="vend-card-name">Freezer 550</div>
-        <div class="vend-card-desc">AI-powered frozen food vending machine. Sells ice cream, frozen meals, and cold snacks with the same tap-and-go checkout experience.</div>
+        <h3 class="vend-card-name">Freezer 550</h3>
+        <p class="vend-card-desc">AI-powered frozen food vending machine. Sells ice cream, frozen meals, and cold snacks with the same tap-and-go checkout experience.</p>
         <div class="vend-card-specs"><span class="vend-spec">~384 items</span><span class="vend-spec">Frozen</span><span class="vend-spec">AI Vision</span></div>
       </div>
-      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement →</a></div>
+      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div>
     </div>
-  </div>
-</div>
+      </div>
+    </div>
+  </section>
 
-
-</div>
-
-<!-- Dixie Narco (ASI) -->
-<div class="vendor-section">
-  <div class="vendor-header">
-    <span class="vendor-name">Glass-Front &amp; Soda Machines</span>
-  </div>
-  <div class="vend-grid">
-    <div class="vend-card">
-      <div class="vend-card-img"><img src="images/vend-dn3800-bevmax.jpg" alt="Dixie Narco 3800 BevMax Media 6 Touchscreen" loading="lazy" width="380" height="659"/></div>
+  <section class="band white">
+    <div class="shell">
+      <div class="band-head">
+        <div>
+          <span class="kicker">Machine type 2</span>
+          <h2>Glass-front and soda machines.</h2>
+        </div>
+        <p>Conventional beverage machines for sites that want a familiar format.</p>
+      </div>
+      <div class="vend-grid">
+        <div class="vend-card">
+      <div class="vend-card-img"><img src="images/vend-dn3800-bevmax.jpg" alt="Dixie Narco 3800 BevMax Media 6 Touchscreen" loading="lazy" width="380" height="659"></div>
       <div class="vend-card-body">
-        <div class="vend-card-name">DN-3800 BevMax Media 6</div>
-        <div class="vend-card-desc">Premium media-enabled beverage vending machine with 9" touchscreen display. Fully reconditioned, tested, and guaranteed. Perfect for high-visibility locations.</div>
+        <h3 class="vend-card-name">DN-3800 BevMax Media 6</h3>
+        <p class="vend-card-desc">Premium media-enabled beverage vending machine with 9" touchscreen display. Fully reconditioned, tested, and guaranteed. Perfect for high-visibility locations.</p>
         <div class="vend-card-specs"><span class="vend-spec">9" Touchscreen</span><span class="vend-spec">Media Enabled</span><span class="vend-spec">Reconditioned</span></div>
       </div>
-      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement →</a></div>
+      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div>
     </div>
-    <div class="vend-card">
-      <div class="vend-card-img"><img src="images/vend-dn5800-bevmax.png" alt="Dixie Narco DN-5800-6 BevMax" loading="lazy" width="500" height="500"/></div>
+        <div class="vend-card">
+      <div class="vend-card-img"><img src="images/vend-dn5800-bevmax.png" alt="Dixie Narco DN-5800-6 BevMax" loading="lazy" width="500" height="500"></div>
       <div class="vend-card-body">
-        <div class="vend-card-name">DN-5800-6 BevMax</div>
-        <div class="vend-card-desc">High-capacity glass-front beverage vendor with 6 columns and wide-mouth opening. Handles bottles, cans, and oversized beverages with ease. Reconditioned and guaranteed.</div>
+        <h3 class="vend-card-name">DN-5800-6 BevMax</h3>
+        <p class="vend-card-desc">High-capacity glass-front beverage vendor with 6 columns and wide-mouth opening. Handles bottles, cans, and oversized beverages with ease. Reconditioned and guaranteed.</p>
         <div class="vend-card-specs"><span class="vend-spec">6 Columns</span><span class="vend-spec">Glass Front</span><span class="vend-spec">High Capacity</span></div>
       </div>
-      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement →</a></div>
+      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div>
     </div>
-    <div class="vend-card">
-      <div class="vend-card-img"><img src="images/vend-dn501e.jpg" alt="Dixie Narco 501E" loading="lazy" width="351" height="600"/></div>
+        <div class="vend-card">
+      <div class="vend-card-img"><img src="images/vend-dn501e.jpg" alt="Dixie Narco 501E" loading="lazy" width="351" height="600"></div>
       <div class="vend-card-body">
-        <div class="vend-card-name">Dixie Narco 501E</div>
-        <div class="vend-card-desc">Classic workhorse beverage vending machine. Reliable, easy to operate, and widely supported. Handles 12oz cans, 16oz cans, and 20oz bottles with multi-price capability.</div>
+        <h3 class="vend-card-name">Dixie Narco 501E</h3>
+        <p class="vend-card-desc">Classic workhorse beverage vending machine. Reliable, easy to operate, and widely supported. Handles 12oz cans, 16oz cans, and 20oz bottles with multi-price capability.</p>
         <div class="vend-card-specs"><span class="vend-spec">Multi-Price</span><span class="vend-spec">MDB</span><span class="vend-spec">Cans &amp; Bottles</span></div>
       </div>
-      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement →</a></div>
+      <div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div>
     </div>
-    
-  </div>
-</div>
-<!-- Coffee & Espresso Machines -->
-<div class="vendor-section">
-<div class="vendor-header"><span class="vendor-name">Coffee &amp; Espresso Machines</span></div>
-<div class="vend-grid">
-  <div class="vend-card"><div class="vend-card-img"><img src="images/vend-espresso-countertop.jpg" alt="Compact countertop touchscreen espresso machine" loading="lazy" width="600" height="600"></div><div class="vend-card-body"><div class="vend-card-name">Countertop Touchscreen Espresso</div><div class="vend-card-desc">Compact bean-to-cup machine for break rooms and lobbies. A large touchscreen menu pours espresso, cappuccino, latte and more at the tap of a finger, with contactless connectivity for remote monitoring.</div><div class="vend-card-specs"><span class="vend-spec">Bean-to-Cup</span><span class="vend-spec">Touchscreen</span><span class="vend-spec">Countertop</span><span class="vend-spec">Connected</span></div></div><div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement &rarr;</a></div></div>
-  <div class="vend-card"><div class="vend-card-img"><img src="images/vend-coffee-highvolume.avif" alt="High-volume fully automatic specialty coffee machine" loading="lazy" width="1280" height="905"></div><div class="vend-card-body"><div class="vend-card-name">High-Volume Specialty Coffee Center</div><div class="vend-card-desc">Premium fully automatic machine built for busy sites. Dual bean hoppers and an automatic milk system deliver a full cafe menu — hot and iced lattes, mochas, macchiatos and more — with self-cleaning for consistent quality all day.</div><div class="vend-card-specs"><span class="vend-spec">Dual Hoppers</span><span class="vend-spec">Hot &amp; Iced</span><span class="vend-spec">Auto-Clean</span><span class="vend-spec">High Volume</span></div></div><div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement &rarr;</a></div></div>
-  <div class="vend-card"><div class="vend-card-img"><img src="images/vend-coffee-freestanding.webp" alt="Freestanding hot drink coffee vending machine" loading="lazy" width="1200" height="1200"></div><div class="vend-card-body"><div class="vend-card-name">Freestanding Hot-Drink Vendor</div><div class="vend-card-desc">Tall stand-alone coffee vendor for high-traffic areas. Simple button selection serves coffee, espresso, cappuccino and hot chocolate into cups on demand, with coin and card payment built in.</div><div class="vend-card-specs"><span class="vend-spec">Freestanding</span><span class="vend-spec">Cup Dispense</span><span class="vend-spec">Coin &amp; Card</span><span class="vend-spec">Self-Serve</span></div></div><div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request Placement &rarr;</a></div></div></div></div>
+      </div>
+    </div>
+  </section>
 
-  </div>
+  <section class="band">
+    <div class="shell">
+      <div class="band-head">
+        <div>
+          <span class="kicker">Machine type 3</span>
+          <h2>Coffee and espresso machines.</h2>
+        </div>
+        <p>From a countertop unit for a break room to a freestanding vendor for a busy lobby.</p>
+      </div>
+      <div class="vend-grid">
+        <div class="vend-card"><div class="vend-card-img"><img src="images/vend-espresso-countertop.jpg" alt="Compact countertop touchscreen espresso machine" loading="lazy" width="600" height="600"></div><div class="vend-card-body"><h3 class="vend-card-name">Countertop Touchscreen Espresso</h3><p class="vend-card-desc">Compact bean-to-cup machine for break rooms and lobbies. A large touchscreen menu pours espresso, cappuccino, latte and more at the tap of a finger, with contactless connectivity for remote monitoring.</p><div class="vend-card-specs"><span class="vend-spec">Bean-to-Cup</span><span class="vend-spec">Touchscreen</span><span class="vend-spec">Countertop</span><span class="vend-spec">Connected</span></div></div><div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div></div>
+        <div class="vend-card"><div class="vend-card-img"><img src="images/vend-coffee-highvolume.avif" alt="High-volume fully automatic specialty coffee machine" loading="lazy" width="1280" height="905"></div><div class="vend-card-body"><h3 class="vend-card-name">High-Volume Specialty Coffee Center</h3><p class="vend-card-desc">Premium fully automatic machine built for busy sites. Dual bean hoppers and an automatic milk system deliver a full cafe menu — hot and iced lattes, mochas, macchiatos and more — with self-cleaning for consistent quality all day.</p><div class="vend-card-specs"><span class="vend-spec">Dual Hoppers</span><span class="vend-spec">Hot &amp; Iced</span><span class="vend-spec">Auto-Clean</span><span class="vend-spec">High Volume</span></div></div><div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div></div>
+        <div class="vend-card"><div class="vend-card-img"><img src="images/vend-coffee-freestanding.webp" alt="Freestanding hot drink coffee vending machine" loading="lazy" width="1200" height="1200"></div><div class="vend-card-body"><h3 class="vend-card-name">Freestanding Hot-Drink Vendor</h3><p class="vend-card-desc">Tall stand-alone coffee vendor for high-traffic areas. Simple button selection serves coffee, espresso, cappuccino and hot chocolate into cups on demand, with coin and card payment built in.</p><div class="vend-card-specs"><span class="vend-spec">Freestanding</span><span class="vend-spec">Cup Dispense</span><span class="vend-spec">Coin &amp; Card</span><span class="vend-spec">Self-Serve</span></div></div><div class="vend-card-footer"><a class="vend-cta" href="contact.html">Request placement</a></div></div>
+      </div>
+    </div>
+  </section>
 
-
-  <div class="content-section" style="padding-top:0;">
-      <div class="divider" style="margin:48px 0 40px;width:100%;"></div>
+  <section class="band white">
+    <div class="shell">
       <div class="brand-split">
         <figure><img src="Pictures/brand/vending-retail.webp" alt="Concept rendering of a Zen Lockers branded vending machine with pickup lockers" width="517" height="446" loading="lazy"></figure>
         <div>
-          <p class="sec-label">Branded for your site</p>
-          <h2 class="sec-title" style="font-size:clamp(24px,3vw,34px);">Snacks, drinks, and essentials, <em>on brand</em></h2>
-          <p class="sec-body">Pair a stocked vending machine with pickup lockers for residents, members, or employees. Snacks, beverages, PPE, and everyday essentials are available any time, with tap-to-pay checkout.</p>
+          <span class="kicker">Branded for your site</span>
+          <h2 class="band-h">Snacks, drinks, and essentials, on brand.</h2>
+          <p class="band-lede">Pair a stocked vending machine with pickup lockers for residents, members, or employees. Snacks, beverages, PPE, and everyday essentials are available any time, with tap-to-pay checkout.</p>
           <p class="brand-note">Concept rendering. Exact cabinet, colors, wrap, and screen branding vary by model and are confirmed in your quote.</p>
         </div>
       </div>
-      <div class="divider" style="margin:48px 0 40px;width:100%;"></div>
-      <p class="sec-label">Before Placement</p>
-      <h2 class="sec-title" style="font-size:clamp(26px,3.4vw,38px);">What we agree <em>in writing</em></h2>
-      <p class="sec-body">Before a machine goes in, we put the details in writing so there are no surprises for your property or your residents.</p>
-      <div class="buy-grid">
-        <div class="buy-item"><h3>Location &amp; traffic</h3><p>Where the machine goes, how much foot traffic it sees, and the clearances it needs.</p></div>
-        <div class="buy-item"><h3>Power</h3><p>A dedicated outlet near the spot, and who handles any electrical work.</p></div>
-        <div class="buy-item"><h3>Stocking &amp; service</h3><p>How often it's restocked and cleaned, what goes in it, and how residents report a problem.</p></div>
-        <div class="buy-item"><h3>Payments</h3><p>Card, tap-to-pay, and app checkout, plus who handles refunds.</p></div>
-        <div class="buy-item"><h3>Terms</h3><p>Who owns the machine, any cost to the property, and how either side can end the placement.</p></div>
-        <div class="buy-item"><h3>Certifications</h3><p>Safety listings belong to the machine's manufacturer. We confirm them for the specific model placed.</p></div>
-      </div>
-  </div>
-
-  <section class="cta-section reveal">
-    <h2 class="cta-title">Want a Machine<br>at Your Property?</h2>
-    <p class="cta-sub">Tell us about your location and traffic — we'll recommend the right machine and handle placement, stocking, and service.</p>
-    <div class="cta-btns">
-      <a href="contact.html" class="btn-primary">Request Placement →</a>
     </div>
   </section>
-</div>
+
+  <section class="band">
+    <div class="shell">
+      <div class="band-head">
+        <div>
+          <span class="kicker">Before placement</span>
+          <h2>What we agree in writing.</h2>
+        </div>
+        <p>Before a machine goes in, we put the details in writing so there are no surprises for your property or your residents.</p>
+      </div>
+      <div class="terms">
+        <div><h3>Location &amp; traffic</h3><p>Where the machine goes, how much foot traffic it sees, and the clearances it needs.</p></div>
+        <div><h3>Power</h3><p>A dedicated outlet near the spot, and who handles any electrical work.</p></div>
+        <div><h3>Stocking &amp; service</h3><p>How often it's restocked and cleaned, what goes in it, and how residents report a problem.</p></div>
+        <div><h3>Payments</h3><p>Card, tap-to-pay, and app checkout, plus who handles refunds.</p></div>
+        <div><h3>Terms</h3><p>Who owns the machine, any cost to the property, and how either side can end the placement.</p></div>
+        <div><h3>Certifications</h3><p>Safety listings belong to the machine's manufacturer. We confirm them for the specific model placed.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="shell close-grid">
+      <h2>Want a machine at your property?</h2>
+      <div>
+        <p>Tell us about your location and traffic. We recommend the right machine and handle placement, stocking, and service.</p>
+        <div class="ph-actions">
+          <a href="contact.html" class="btn-primary">Request placement</a>
+          <a href="faq.html" class="btn-outline">Read common questions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
 <footer>
 <div class="footer-main">
