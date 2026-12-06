@@ -146,6 +146,21 @@
 .solution-go{font-size:14px;font-weight:600;color:var(--brand);white-space:nowrap;}
 .solution-row:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;}
 .solution-row:hover .solution-go{color:var(--ink);}
+.lead-product{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;border-top:1px solid var(--ink);padding:32px 0 8px;}
+.lead-media{position:relative;display:block;border-radius:4px;overflow:hidden;background:var(--tint);}
+.lead-media img{display:block;width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;}
+.lead-tag{position:absolute;left:12px;bottom:12px;background:rgba(15,27,45,.82);color:#fff;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:3px;}
+.lead-kicker{margin:0 0 10px;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.11em;text-transform:uppercase;color:var(--brand);}
+.lead-body h3{margin:0 0 14px;font-size:clamp(26px,2.6vw,34px);line-height:1.15;color:var(--ink);}
+.lead-body p{margin:0;color:var(--slate);font-size:16px;line-height:1.65;}
+.lead-points{list-style:none;margin:20px 0 26px;padding:0;border-top:1px solid var(--line);}
+.lead-points li{padding:11px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink);}
+.lead-actions{display:flex;flex-wrap:wrap;gap:12px;}
+.also-head{margin:56px 0 14px;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.11em;text-transform:uppercase;color:var(--slate);}
+.solution-list.also{border-top-color:var(--line);}
+.solution-list.also .solution-row{grid-template-columns:96px 1fr 1.7fr auto;padding:14px 0;}
+.solution-list.also .solution-row img{width:96px;height:64px;}
+.solution-list.also .solution-row h3{font-size:20px;}
 
 /* founder */
 .founder{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:start;}
@@ -193,7 +208,9 @@
   .exhibit-pair{grid-template-columns:1fr;}
   .gallery-grid{grid-template-columns:1fr 1fr;}
   .process-grid{grid-template-columns:1fr 1fr;gap:32px 20px;}
-  .solution-row{grid-template-columns:96px 1fr;gap:6px 18px;align-items:start;}
+  .lead-product{grid-template-columns:1fr;gap:24px;padding-top:24px;}
+  .also-head{margin-top:40px;}
+  .solution-row,.solution-list.also .solution-row{grid-template-columns:96px 1fr;gap:6px 18px;align-items:start;}
   .solution-row img{width:96px;height:72px;grid-row:1/4;}
   .solution-row p,.solution-go{grid-column:2;}
 }
@@ -246,19 +263,20 @@
   </a>
   <div class="nav-links">
     <div class="nav-item">
-      <a class="nav-link" href="parcel-lockers.html" data-nav="lockers">Lockers <span class="arrow">▾</span></a>
+      <a class="nav-link" href="parcel-lockers.html" data-nav="lockers">Parcel Lockers <span class="arrow">▾</span></a>
       <div class="dropdown">
         <a class="dropdown-item" href="parcel-lockers.html"><span class="dropdown-dot"></span>Outdoor Parcel Lockers</a>
         <a class="dropdown-item" href="indoor-delivery-boxes.html"><span class="dropdown-dot"></span>Indoor Delivery Boxes</a>
+        <a class="dropdown-item" href="property-managers.html"><span class="dropdown-dot"></span>For Apartment Communities</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a class="nav-link" href="food-lockers.html" data-nav="services">Also Available <span class="arrow">▾</span></a>
+      <div class="dropdown">
         <a class="dropdown-item" href="key-boxes.html"><span class="dropdown-dot"></span>Smart Key Boxes</a>
         <a class="dropdown-item" href="wardrobe-lockers.html"><span class="dropdown-dot"></span>Smart Wardrobe Lockers</a>
         <a class="dropdown-item" href="food-lockers.html"><span class="dropdown-dot"></span>Food &amp; Restaurant Lockers</a>
         <a class="dropdown-item" href="sports-lockers.html"><span class="dropdown-dot"></span>Sports Rental Lockers</a>
-      </div>
-    </div>
-    <div class="nav-item">
-      <a class="nav-link" href="vending.html" data-nav="services">Property Services <span class="arrow">▾</span></a>
-      <div class="dropdown">
         <a class="dropdown-item" href="vending.html"><span class="dropdown-dot"></span>Vending Placement</a>
         <a class="dropdown-item" href="trash-runners.html"><span class="dropdown-dot"></span>Valet Trash Service</a>
       </div>
@@ -280,12 +298,12 @@
   <div class="mobile-menu" id="mobileMenu">
     <a class="mm-link" href="parcel-lockers.html">Outdoor Parcel Lockers</a>
     <a class="mm-link" href="indoor-delivery-boxes.html">Indoor Delivery Boxes</a>
+    <a class="mm-link" href="property-managers.html">For Apartment Communities</a>
     <a class="mm-link" href="key-boxes.html">Smart Key Boxes</a>
     <a class="mm-link" href="wardrobe-lockers.html">Smart Wardrobe Lockers</a>
     <a class="mm-link" href="food-lockers.html">Food &amp; Restaurant Lockers</a>
     <a class="mm-link" href="sports-lockers.html">Sports Rental Lockers</a>
     <a class="mm-link" href="vending.html">Vending &amp; Valet Trash</a>
-    <a class="mm-link" href="property-managers.html">For Property Managers</a>
     <a class="mm-link" href="markets.html">Who We Serve</a>
     <a class="mm-link" href="enterprise-badge.html">Enterprise</a>
     <a class="mm-link" href="how-it-works.html">How It Works</a>
@@ -302,7 +320,7 @@
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <p class="hero-eyebrow">Smart parcel lockers · Nationwide</p>
+          <p class="hero-eyebrow">Parcel lockers for apartment communities · Nationwide</p>
           <h1>Package theft ends at the locker door.</h1>
           <p class="hero-sub">Zen Lockers quotes, installs, and services smart parcel lockers for apartment communities. Every delivery goes behind a locked steel door that opens only for the person it belongs to.</p>
           <div class="hero-actions">
@@ -316,7 +334,7 @@
         </figure>
       </div>
       <dl class="hero-ledger">
-        <div><dt>Who we serve</dt><dd>Apartment communities, restaurants, hotels, and workplaces</dd></div>
+        <div><dt>Who we serve</dt><dd>Apartment communities and the teams that manage them</dd></div>
         <div><dt>Hardware</dt><dd>alfaBOX by ALFA 3, mains, solar, or battery powered</dd></div>
         <div><dt>Carriers</dt><dd>Every carrier delivers into the same bank</dd></div>
         <div><dt>Service</dt><dd>Installed and supported by the same team, nationwide</dd></div>
@@ -423,15 +441,15 @@
       <div class="section-head">
         <div>
           <span class="eyebrow">The equipment</span>
-          <h2>One partner. Every kind of locker.</h2>
+          <h2>The lockers we put in apartment communities.</h2>
         </div>
-        <p>The equipment lines we quote, install, and service. Select any image for a closer look.</p>
+        <p>Parcel lockers come first. The other equipment we quote is one tab away. Select any image for a closer look.</p>
       </div>
       <div class="filter-bar" role="group" aria-label="Filter equipment">
-        <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
-        <button class="filter-btn" data-filter="parcel" aria-pressed="false">Parcel &amp; delivery</button>
+        <button class="filter-btn active" data-filter="parcel" aria-pressed="true">Parcel lockers</button>
         <button class="filter-btn" data-filter="keys" aria-pressed="false">Keys &amp; wardrobe</button>
         <button class="filter-btn" data-filter="food" aria-pressed="false">Food &amp; vending</button>
+        <button class="filter-btn" data-filter="all" aria-pressed="false">Everything</button>
       </div>
       <div class="gallery-grid">
         <button class="gallery-card" data-category="parcel" aria-label="View: alfaBOX Prime lobby parcel lockers at dusk, concept rendering">
@@ -454,37 +472,37 @@
           <span class="gallery-tag">Manufacturer photo</span>
           <div class="gallery-info"><small>Indoor delivery boxes</small><strong>Lobby &amp; mail-room delivery</strong></div>
         </button>
-        <button class="gallery-card" data-category="keys" aria-label="View: Key alfaBOX self-service key station">
+        <button class="gallery-card" data-category="keys" hidden aria-label="View: Key alfaBOX self-service key station">
           <img src="https://www.alfa3.eu/editor/image/banner_pool/13/boxy-na-klice-1-h1_filename_13.jpg" alt="Key alfaBOX self-service key station" loading="lazy" width="2500" height="725">
           <span class="gallery-tag">Manufacturer photo</span>
           <div class="gallery-info"><small>Smart key boxes</small><strong>24/7 key drop-off &amp; pickup</strong></div>
         </button>
-        <button class="gallery-card" data-category="keys" aria-label="View: Smart wardrobe lockers in a staff changing room">
+        <button class="gallery-card" data-category="keys" hidden aria-label="View: Smart wardrobe lockers in a staff changing room">
           <img src="https://www.alfa3.eu/editor/image/banner_pool/24/chytre-satny-1-1-h1_filename_24.jpg" alt="Smart wardrobe lockers in a staff changing room" loading="lazy" width="2500" height="1426">
           <span class="gallery-tag">Manufacturer photo</span>
           <div class="gallery-info"><small>Smart wardrobe lockers</small><strong>Staff lockers, no keys to lose</strong></div>
         </button>
-        <button class="gallery-card" data-category="food" aria-label="View: AI smart-checkout cooler">
+        <button class="gallery-card" data-category="food" hidden aria-label="View: AI smart-checkout cooler">
           <img src="vending-install.jpg" alt="AI smart-checkout cooler" loading="lazy" width="824" height="1100">
           <span class="gallery-tag real">Live · Houston</span>
           <div class="gallery-info"><small>Vending amenity</small><strong>AI cooler, live on site</strong></div>
         </button>
-        <button class="gallery-card" data-category="food" aria-label="View: Food pickup locker in a casual dining room, concept rendering">
+        <button class="gallery-card" data-category="food" hidden aria-label="View: Food pickup locker in a casual dining room, concept rendering">
           <img src="Pictures/food-locker-restaurant.webp" alt="Food pickup locker in a casual dining room, concept rendering" loading="lazy" width="457" height="327">
           <span class="gallery-tag">Concept setting</span>
           <div class="gallery-info"><small>Restaurants</small><strong>To-go, off the counter</strong></div>
         </button>
-        <button class="gallery-card" data-category="food" aria-label="View: Food pickup locker beside a pizzeria oven, concept rendering">
+        <button class="gallery-card" data-category="food" hidden aria-label="View: Food pickup locker beside a pizzeria oven, concept rendering">
           <img src="Pictures/food-locker-pizzeria.webp" alt="Food pickup locker beside a pizzeria oven, concept rendering" loading="lazy" width="457" height="327">
           <span class="gallery-tag">Concept setting</span>
           <div class="gallery-info"><small>Pizza &amp; takeaway</small><strong>Hot orders, waiting hot</strong></div>
         </button>
-        <button class="gallery-card" data-category="food" aria-label="View: Food pickup locker in a hotel lobby, concept rendering">
+        <button class="gallery-card" data-category="food" hidden aria-label="View: Food pickup locker in a hotel lobby, concept rendering">
           <img src="Pictures/food-locker-hotel-lobby.webp" alt="Food pickup locker in a hotel lobby, concept rendering" loading="lazy" width="457" height="327">
           <span class="gallery-tag">Concept setting</span>
           <div class="gallery-info"><small>Hospitality</small><strong>Lobby pickup, no front-desk pile</strong></div>
         </button>
-        <button class="gallery-card" data-category="food" aria-label="View: Food pickup locker in an apartment lobby, concept rendering">
+        <button class="gallery-card" data-category="food" hidden aria-label="View: Food pickup locker in an apartment lobby, concept rendering">
           <img src="Pictures/food-locker-apartment-lobby.webp" alt="Food pickup locker in an apartment lobby, concept rendering" loading="lazy" width="457" height="327">
           <span class="gallery-tag">Concept setting</span>
           <div class="gallery-info"><small>Multifamily</small><strong>Resident lobby pickup</strong></div>
@@ -501,17 +519,32 @@
       <div class="section-head">
         <div>
           <span class="eyebrow">What we install</span>
-          <h2>Parcel lockers first. The rest of the property, too.</h2>
+          <h2>Parcel lockers for apartments. That is the job.</h2>
         </div>
-        <p>Start with secure package delivery, then add the equipment your residents, staff, and customers need, all from one team.</p>
+        <p>Most of our work is one thing: a locker bank that takes packages off the leasing office's hands. Everything else on this page is available when a property asks for it.</p>
       </div>
-      <div class="solution-list">
-        <a class="solution-row" href="parcel-lockers.html">
-          <img src="https://www.alfa3.eu/editor/image/banner_pool/22/sestava-amsterdam-alfabox-prime-flex-lite-2-2_filename_22.jpg" alt="alfaBOX outdoor parcel lockers by ALFA 3" width="2000" height="851" loading="lazy">
-          <h3>Outdoor parcel lockers</h3>
-          <p>Our core product. Modular alfaBOX banks for apartment communities. Couriers drop packages, residents get a code, and the leasing office stops being a package room.</p>
-          <span class="solution-go">View lockers →</span>
+      <div class="lead-product">
+        <a class="lead-media" href="parcel-lockers.html">
+          <img src="https://www.alfa3.eu/editor/image/banner_pool/22/sestava-amsterdam-alfabox-prime-flex-lite-2-2_filename_22.jpg" alt="alfaBOX outdoor parcel lockers by ALFA 3, mains, solar and battery models" width="2000" height="851" loading="lazy">
+          <span class="lead-tag">Manufacturer photo</span>
         </a>
+        <div class="lead-body">
+          <p class="lead-kicker">Our core product</p>
+          <h3>Outdoor parcel lockers for apartment communities</h3>
+          <p>Modular alfaBOX banks. Couriers drop packages, residents get a code, and the leasing office stops being a package room.</p>
+          <ul class="lead-points">
+            <li>Every carrier delivers into the same bank</li>
+            <li>Mains, solar, or battery powered</li>
+            <li>Installed and supported by the same team</li>
+          </ul>
+          <div class="lead-actions">
+            <a class="btn-primary" href="parcel-lockers.html">View parcel lockers</a>
+            <a class="btn-outline" href="property-managers.html">For property managers</a>
+          </div>
+        </div>
+      </div>
+      <h3 class="also-head">Also available</h3>
+      <div class="solution-list also">
         <a class="solution-row" href="indoor-delivery-boxes.html">
           <img src="Pictures/brand/package-lockers.webp" alt="Concept rendering of a Zen Lockers branded package locker in an apartment lobby" width="518" height="489" loading="lazy">
           <h3>Indoor delivery boxes</h3>
@@ -628,9 +661,9 @@
 <div class="footer-social"><a href="mailto:Jay.Hughes@zenlockers.com" title="Email">@</a><a href="tel:8327242007" title="Call">&#9742;</a><a href="https://www.linkedin.com/in/jayhughes-zenlockers/" title="LinkedIn" target="_blank" rel="noopener">in</a><a href="https://www.instagram.com/zenlockers/" title="Instagram" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.8" cy="6.2" r="1.3" fill="currentColor" stroke="none"/></svg></a></div>
 </div>
 <div class="footer-cols">
-<div class="footer-col"><h4>Lockers</h4><ul><li><a href="parcel-lockers.html">Outdoor Parcel Lockers</a></li><li><a href="indoor-delivery-boxes.html">Indoor Delivery Boxes</a></li><li><a href="key-boxes.html">Smart Key Boxes</a></li><li><a href="wardrobe-lockers.html">Smart Wardrobe Lockers</a></li><li><a href="food-lockers.html">Food &amp; Restaurant Lockers</a></li><li><a href="sports-lockers.html">Sports Rental Lockers</a></li></ul></div>
-<div class="footer-col"><h4>Who We Serve</h4><ul><li><a href="property-managers.html">Apartments &amp; Property Managers</a></li><li><a href="markets.html#food">Restaurants &amp; Food Service</a></li><li><a href="markets.html#corporate">Offices &amp; Industrial</a></li><li><a href="markets.html">All Markets</a></li></ul></div>
-<div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Zen Lockers</a></li><li><a href="how-it-works.html">How It Works</a></li><li><a href="faq.html">Common Questions</a></li><li><a href="service-area.html">Service Area</a></li><li><a href="vending.html">Vending Placement</a></li><li><a href="trash-runners.html">Valet Trash Service</a></li><li><a href="contact.html">Request a Quote</a></li></ul></div>
+<div class="footer-col"><h4>Parcel Lockers</h4><ul><li><a href="parcel-lockers.html">Outdoor Parcel Lockers</a></li><li><a href="indoor-delivery-boxes.html">Indoor Delivery Boxes</a></li><li><a href="property-managers.html">For Apartment Communities</a></li><li><a href="how-it-works.html">How It Works</a></li><li><a href="faq.html">Common Questions</a></li></ul></div>
+<div class="footer-col"><h4>Also Available</h4><ul><li><a href="key-boxes.html">Smart Key Boxes</a></li><li><a href="wardrobe-lockers.html">Smart Wardrobe Lockers</a></li><li><a href="food-lockers.html">Food &amp; Restaurant Lockers</a></li><li><a href="sports-lockers.html">Sports Rental Lockers</a></li><li><a href="vending.html">Vending Placement</a></li><li><a href="trash-runners.html">Valet Trash Service</a></li></ul></div>
+<div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Zen Lockers</a></li><li><a href="markets.html">Who We Serve</a></li><li><a href="enterprise-badge.html">Enterprise</a></li><li><a href="service-area.html">Service Area</a></li><li><a href="contact.html">Request a Quote</a></li></ul></div>
 <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:Jay.Hughes@zenlockers.com">Jay.Hughes@zenlockers.com</a></li><li><a href="tel:8327242007">832 724 2007</a></li><li><span>3050 Post Oak Blvd, Suite 510-U60<br>Houston, TX 77056</span></li></ul></div>
 </div>
 </div>
