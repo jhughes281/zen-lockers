@@ -162,6 +162,7 @@
 .cf-products label{display:flex;align-items:center;gap:9px;font-size:14px;color:#10202F;margin:0 0 8px;text-transform:none;letter-spacing:0;cursor:pointer;}
 .cf-group .cf-products input,.cf-products input[type=checkbox]{width:auto;margin:0;accent-color:#1E3A5F;}
 .cf-group input[aria-invalid=true],.cf-group textarea[aria-invalid=true]{border-color:#A94438;}
+.cf-captcha{margin:4px 0 12px;min-height:78px;}
 .cf-status{display:none;margin-top:14px;padding:12px 16px;border-radius:4px;font-size:14px;line-height:1.5;}
 .cf-status.ok{display:block;background:rgba(30,58,95,0.08);border:1px solid rgba(30,58,95,0.35);color:#1E3A5F;}
 .cf-status.err{display:block;background:rgba(169,68,56,0.08);border:1px solid rgba(169,68,56,0.4);color:#A94438;}
@@ -191,6 +192,7 @@
 <input type="hidden" name="subject" value="New quote request — Zen Lockers website"/>
 <input type="hidden" name="from_name" value="Zen Lockers Website"/>
 <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none !important;"/>
+<div class="h-captcha cf-captcha" data-captcha="true"></div>
 <button type="submit" class="cf-submit">Request a Quote &#8594;</button>
 <p style="font-size:12px;color:#516071;margin-top:10px;line-height:1.6;"><span class="req">*</span> Required. Reply within one business day. Vendor documents (W-9, COI) available on request.</p>
 <p id="cfStatus" class="cf-status" role="status" aria-live="polite"></p>
@@ -222,6 +224,11 @@
       bad.focus(); return;
     }
     if(form.querySelector('[name="botcheck"]').checked) return;
+    var cap = form.querySelector('textarea[name="h-captcha-response"]');
+    if(!cap || !cap.value){
+      show(cap ? 'Please check the "I am human" box above the button.' : 'The spam check did not load. Please refresh the page, or email us at ' + INBOX + '.', false);
+      return;
+    }
 
     var key = (data.get('access_key')||'').trim();
     var configured = key.length > 0;
@@ -235,7 +242,7 @@
           else { show('Sorry, something went wrong. Please email us directly at ' + INBOX + '.', false); }
         })
         .catch(function(){ show('Network error. Please email us directly at ' + INBOX + '.', false); })
-        .finally(function(){ btn.disabled = false; btn.innerHTML = label; });
+        .finally(function(){ btn.disabled = false; btn.innerHTML = label; if(window.hcaptcha){ try{ window.hcaptcha.reset(); }catch(_){} } });
     } else {
       show('This form is temporarily unavailable. Please email us at ' + INBOX + ' or call 832 724 2007.', false);
     }
@@ -273,5 +280,6 @@
 (function(){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)});})();
 </script>
 <script src="js/analytics.js" defer></script>
+<script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
