@@ -606,3 +606,18 @@ h2.band-h:first-child{margin-top:0;}
   .installed figure{max-width:240px;}
   .scene-card img{height:130px;}
 }
+
+/* ALFA 3 catalogue images: always shown whole, never cropped */
+.pg-h{font-family:var(--display);font-size:24px;font-weight:600;color:var(--ink);margin:48px 0 6px;}
+.pg-p{margin:0 0 18px;font-size:15px;line-height:1.6;color:var(--slate);}
+.pg{display:grid;gap:16px;}
+.pg.c4{grid-template-columns:repeat(4,1fr);}
+.pg.c7{grid-template-columns:repeat(7,1fr);}
+.pg figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;}
+.pg img{display:block;width:100%;height:260px;object-fit:contain;background:#fff;}
+.pg figcaption{padding:12px 14px 14px;font-size:13px;line-height:1.5;color:var(--slate);border-top:1px solid var(--line);flex:1;}
+.pg figcaption strong{display:block;font-size:14.5px;color:var(--ink);}
+.pg-one{background:#fff;border:1px solid var(--line);border-radius:4px;padding:20px;}
+.pg-one img{display:block;width:100%;max-width:460px;height:auto;margin:0 auto;}
+@media(max-width:900px){.pg.c4{grid-template-columns:1fr 1fr;}.pg.c7{grid-template-columns:repeat(3,1fr);}}
+@media(max-width:600px){.pg.c7{grid-template-columns:1fr 1fr;}.pg img{height:210px;}}
