@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://zenlockers.com/Pictures/brand/zen-lockers-brand.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=exec5">
+<link rel="stylesheet" href="css/site.css?v=exec6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -119,25 +119,25 @@
           <h1>Get your leasing office out of the package business.</h1>
         </div>
         <div>
-          <p class="ph-lede">Smart parcel lockers for apartment communities, quoted, installed, and serviced by one team, nationwide. Packages go behind a locked door, residents get a pickup code, and your staff gets their afternoons back.</p>
+          <p class="ph-lede">At 50 packages a day and 10 minutes each, your team spends more than 8 hours a day on packages. Parcel lockers move that work off the leasing office and let residents collect on their own schedule.</p>
           <div class="ph-actions">
             <a href="contact.html" class="btn-primary">Book a free site walk</a>
-            <a href="parcel-lockers.html" class="btn-outline">See the lockers</a>
+            <a href="#savings" class="btn-outline">Calculate your savings</a>
           </div>
         </div>
       </div>
       <dl class="ledger">
-        <div><dt>Hardware</dt><dd>alfaBOX by ALFA 3, on mains, solar, or battery power</dd></div>
-        <div><dt>Placement</dt><dd>Mail room, breezeway, garage, or exterior wall</dd></div>
-        <div><dt>Pricing</dt><dd>Hardware, installation, software, and service on separate lines</dd></div>
-        <div><dt>Service</dt><dd>Nationwide, on a Gold, Silver, or Bronze plan</dd></div>
+        <div><dt>Time</dt><dd>Fewer packages to sign for, log, shelve, and hand back</dd></div>
+        <div><dt>Money</dt><dd>Staff hours go back to leasing and renewals</dd></div>
+        <div><dt>Residents</dt><dd>Pickup at any hour, without waiting on the office</dd></div>
+        <div><dt>Carriers</dt><dd>One bank, not tied to a single carrier</dd></div>
       </dl>
     </div>
   </header>
 
   <section class="band fig">
     <div class="shell">
-      <div class="scene"><img src="https://www.alfa3.eu/editor/image/banner_pool/9/bezkontaktni-dorucovani-zasilek-7-2-3-h1_filename_9.jpg" alt="Resident walking away from an alfaBOX outdoor parcel locker with a package" width="1800" height="1200" loading="eager" style="aspect-ratio:21/9;object-fit:cover;"></div>
+      <div class="scene"><img src="https://www.alfa3.eu/editor/image/banner_pool/9/bezkontaktni-dorucovani-zasilek-7-2-3-h1_filename_9.jpg" alt="Resident walking away from an alfaBOX outdoor parcel locker with a package" width="1800" height="1200" loading="eager" style="height:auto;max-width:900px;margin:0 auto;"></div>
       <p class="credit">ALFA 3 product photos on this page: © ALFA 3, used with permission. Zen Lockers is an independent company and is not an authorized ALFA 3 distributor or partner.</p>
     </div>
   </section>
@@ -160,7 +160,38 @@
     </div>
   </section>
 
-  <section class="band white">
+  <section class="band white" id="savings">
+    <div class="shell">
+      <div class="band-head">
+        <div>
+          <span class="kicker">Labor savings</span>
+          <h2>What packages cost your office.</h2>
+        </div>
+        <p>50 packages a day at 10 minutes each is 500 minutes, or more than 8 staff hours every day. Change the numbers to match your property.</p>
+      </div>
+      <div class="calc">
+        <form id="calcForm" onsubmit="return false">
+          <div class="calc-f"><div><label for="cP">Packages per day</label><output id="oP" for="cP"></output></div><input type="range" id="cP" min="5" max="200" step="5" value="50"></div>
+          <div class="calc-f"><div><label for="cM">Staff minutes per package</label><output id="oM" for="cM"></output></div><input type="range" id="cM" min="1" max="15" step="1" value="10"></div>
+          <div class="calc-f"><div><label for="cW">Staff cost per hour</label><output id="oW" for="cW"></output></div><input type="range" id="cW" min="15" max="50" step="1" value="25"></div>
+          <div class="calc-f"><div><label for="cF">Packages that go into lockers</label><output id="oF" for="cF"></output></div><input type="range" id="cF" min="30" max="100" step="5" value="90"></div>
+        </form>
+        <div class="calc-out" aria-live="polite">
+          <span class="kicker">Staff time value</span>
+          <p class="calc-big"><span id="rY"></span><small>a year</small></p>
+          <dl>
+            <div><dt>Office time today</dt><dd id="rA"></dd></div>
+            <div><dt>Office time with lockers</dt><dd id="rB"></dd></div>
+            <div><dt>Time returned</dt><dd id="rC"></dd></div>
+          </dl>
+          <p class="calc-note">An estimate from your inputs, not a promised saving. Starting values are examples. Minutes per package should cover the whole job: signing, logging, shelving, notifying, finding, and handing over. Based on 260 office days a year. Locker, installation, software, and service costs are not subtracted; those are itemized in your quote.</p>
+          <a href="contact.html" class="btn-primary">Get a quote to compare</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
     <div class="shell">
       <div class="band-head">
         <div>
@@ -177,7 +208,7 @@
     </div>
   </section>
 
-  <section class="band">
+  <section class="band white">
     <div class="shell">
       <div class="split">
         <div>
@@ -207,20 +238,20 @@
     </div>
   </section>
 
-  <section class="band white">
+  <section class="band">
     <div class="shell">
       <div>
         <div style="max-width:74ch;">
           <span class="kicker">Branded for your site</span>
           <h2 class="band-h">An amenity residents actually notice.</h2>
-          <p class="band-lede">A branded locker bank in the lobby or mail room says the property takes package security seriously. That is a talking point on tours and a reason to renew.</p>
+          <p class="band-lede">A branded locker bank in the lobby or mail room says the property takes package security seriously. It gives your team something to show on tours, and it takes a common complaint away from residents deciding whether to renew.</p>
           <p class="brand-note">Cabinet colors, finishes, and branding are subject to what ALFA 3 offers for the model and are confirmed in your quote.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="band">
+  <section class="band white">
     <div class="shell">
       <div class="band-head">
         <div>
@@ -238,7 +269,7 @@
     </div>
   </section>
 
-  <section class="band white">
+  <section class="band">
     <div class="shell">
       <div class="band-head">
         <div>
@@ -259,7 +290,7 @@
     </div>
   </section>
 
-  <section class="band">
+  <section class="band white">
     <div class="shell">
       <div class="band-head">
         <div>
@@ -270,7 +301,7 @@
       </div>
       <div class="qa">
         <details><summary>Who pays for the lockers?</summary><p>That's your decision. Some communities budget it as a capital amenity, and others recover the cost through a resident amenity or package fee. Our quote breaks out every cost so you can model either approach.</p></details>
-        <details><summary>Do all carriers use it?</summary><p>The system is built for courier drop-off with a scan-in workflow. During setup we onboard the carriers that deliver to your property and give your staff a short guide for exceptions.</p></details>
+        <details><summary>Do all carriers use it?</summary><p>The lockers are not tied to one carrier, so UPS, FedEx, Amazon, and local couriers can share the same bank. Each carrier decides whether its drivers deliver into lockers, and USPS has its own rules for apartment mail. During setup we work through this with the carriers that serve your property.</p></details>
         <details><summary>What about oversized packages?</summary><p>We size the door mix to your actual deliveries, including large compartments. Anything that doesn't fit goes to the office as it does today, just far less often.</p></details>
         <details><summary>How much space and power do we need?</summary><p>It depends on the model. Prime runs on mains power, while Flex and Lite can run on solar or battery without an outlet. All of them connect over LTE, so the spot needs cellular coverage. ALFA 3's standard modules are 22 inches wide and 27 inches deep, and the U.S. power version is confirmed before you order. Your quote lists the exact requirements.</p></details>
         <details><summary>How fast can it be installed?</summary><p>Lead time depends on the configuration and order. Your quote includes an estimated date for each stage, from order to first delivery, and equipment dates stay estimates until the manufacturer confirms them.</p></details>
@@ -285,7 +316,7 @@
         <p>Send your unit count and a rough idea of where the lockers would go. We reply within one business day with a site-walk time.</p>
         <div class="ph-actions">
           <a href="contact.html" class="btn-primary">Book a free site walk</a>
-          <a href="index.html#model" class="btn-outline">Model your package hours</a>
+          <a href="#savings" class="btn-outline">Calculate your savings</a>
         </div>
       </div>
     </div>
@@ -316,6 +347,7 @@
 <script>
 (function(){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)});})();
 </script>
+<script src="js/savings.js" defer></script>
 <script src="js/analytics.js" defer></script>
 </body>
 </html>
