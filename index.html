@@ -141,6 +141,8 @@
 .solution-list{border-top:1px solid var(--ink);}
 .solution-row{display:grid;grid-template-columns:132px 1fr 1.5fr auto;gap:28px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;}
 .solution-row img{width:132px;height:88px;object-fit:cover;border-radius:3px;background:var(--tint);display:block;}
+/* ALFA 3 photos must be shown unaltered: never crop them */
+.gallery-card img[src*="alfa3.eu"],.lead-media img[src*="alfa3.eu"],.solution-row img[src*="alfa3.eu"]{object-fit:contain;}
 .solution-row h3{margin:0;font-size:24px;color:var(--ink);}
 .solution-row p{margin:0;color:var(--slate);font-size:15px;line-height:1.6;}
 .solution-go{font-size:14px;font-weight:600;color:var(--brand);white-space:nowrap;}
@@ -329,14 +331,14 @@
           </div>
         </div>
         <figure class="hero-figure">
-          <img src="Pictures/alfabox-prime-in-use.webp" alt="Resident picking up a package and a courier loading parcels at an alfaBOX Prime lobby locker, concept rendering" width="1524" height="704" style="object-position:42% center;">
-          <figcaption><span>alfaBOX Prime lobby locker</span><span>Concept rendering</span></figcaption>
+          <img src="https://www.alfa3.eu/editor/image/banner_pool/9/bezkontaktni-dorucovani-zasilek-7-2-3-h1_filename_9.jpg" alt="Resident walking away from an alfaBOX outdoor parcel locker with a package" width="1800" height="1200" style="aspect-ratio:3/2;height:auto;">
+          <figcaption><span>alfaBOX outdoor parcel locker</span><span>Photo: ALFA 3</span></figcaption>
         </figure>
       </div>
       <dl class="hero-ledger">
         <div><dt>Who we serve</dt><dd>Apartment communities and the teams that manage them</dd></div>
         <div><dt>Hardware</dt><dd>alfaBOX by ALFA 3, mains, solar, or battery powered</dd></div>
-        <div><dt>Carriers</dt><dd>Every carrier delivers into the same bank</dd></div>
+        <div><dt>Carriers</dt><dd>One bank, not tied to a single carrier</dd></div>
         <div><dt>Service</dt><dd>Installed and supported by the same team, nationwide</dd></div>
       </dl>
     </div>
@@ -441,7 +443,7 @@
       <div class="section-head">
         <div>
           <span class="eyebrow">The equipment</span>
-          <h2>The lockers we put in apartment communities.</h2>
+          <h2>The lockers we quote for apartment communities.</h2>
         </div>
         <p>Parcel lockers come first. The other equipment we quote is one tab away. Select any image for a closer look.</p>
       </div>
@@ -452,34 +454,29 @@
         <button class="filter-btn" data-filter="all" aria-pressed="false">Everything</button>
       </div>
       <div class="gallery-grid">
-        <button class="gallery-card" data-category="parcel" aria-label="View: alfaBOX Prime lobby parcel lockers at dusk, concept rendering">
-          <img src="Pictures/alfabox-prime-lobby-dusk.webp" alt="alfaBOX Prime parcel locker bank in a residential lobby at dusk, concept rendering" loading="lazy" width="1376" height="768">
-          <span class="gallery-tag">Concept rendering</span>
-          <div class="gallery-info"><small>Lobby parcel lockers</small><strong>alfaBOX Prime, after hours</strong></div>
-        </button>
         <button class="gallery-card" data-category="parcel" aria-label="View: alfaBOX outdoor parcel lockers, mains, solar and battery models">
           <img src="https://www.alfa3.eu/editor/image/banner_pool/22/sestava-amsterdam-alfabox-prime-flex-lite-2-2_filename_22.jpg" alt="alfaBOX outdoor parcel lockers, mains, solar and battery models" loading="lazy" width="2000" height="851">
-          <span class="gallery-tag">Manufacturer photo</span>
+          <span class="gallery-tag">Photo: ALFA 3</span>
           <div class="gallery-info"><small>Outdoor parcel lockers</small><strong>alfaBOX Prime, Flex &amp; Lite</strong></div>
         </button>
         <button class="gallery-card" data-category="parcel" aria-label="View: Resident collecting a parcel from an alfaBOX locker">
           <img src="https://www.alfa3.eu/editor/filestore/Image/samoobsluzne-dorucovaci-boxy-ref-1(1).jpg" alt="Resident collecting a parcel from an alfaBOX locker" loading="lazy" width="800" height="582">
-          <span class="gallery-tag">Manufacturer photo</span>
+          <span class="gallery-tag">Photo: ALFA 3</span>
           <div class="gallery-info"><small>Self-service pickup</small><strong>Locked until the resident arrives</strong></div>
         </button>
         <button class="gallery-card" data-category="parcel" aria-label="View: Indoor delivery boxes in an office reception">
           <img src="https://www.alfa3.eu/editor/image/banner_pool/23/sestava-interierove-skrine-h1-3_filename_23.jpg" alt="Indoor delivery boxes in an office reception" loading="lazy" width="1897" height="706">
-          <span class="gallery-tag">Manufacturer photo</span>
+          <span class="gallery-tag">Photo: ALFA 3</span>
           <div class="gallery-info"><small>Indoor delivery boxes</small><strong>Lobby &amp; mail-room delivery</strong></div>
         </button>
         <button class="gallery-card" data-category="keys" hidden aria-label="View: Key alfaBOX self-service key station">
           <img src="https://www.alfa3.eu/editor/image/banner_pool/13/boxy-na-klice-1-h1_filename_13.jpg" alt="Key alfaBOX self-service key station" loading="lazy" width="2500" height="725">
-          <span class="gallery-tag">Manufacturer photo</span>
+          <span class="gallery-tag">Photo: ALFA 3</span>
           <div class="gallery-info"><small>Smart key boxes</small><strong>24/7 key drop-off &amp; pickup</strong></div>
         </button>
         <button class="gallery-card" data-category="keys" hidden aria-label="View: Smart wardrobe lockers in a staff changing room">
           <img src="https://www.alfa3.eu/editor/image/banner_pool/24/chytre-satny-1-1-h1_filename_24.jpg" alt="Smart wardrobe lockers in a staff changing room" loading="lazy" width="2500" height="1426">
-          <span class="gallery-tag">Manufacturer photo</span>
+          <span class="gallery-tag">Photo: ALFA 3</span>
           <div class="gallery-info"><small>Smart wardrobe lockers</small><strong>Staff lockers, no keys to lose</strong></div>
         </button>
         <button class="gallery-card" data-category="food" hidden aria-label="View: AI smart-checkout cooler">
@@ -509,7 +506,7 @@
         </button>
       
       </div>
-      <p class="gallery-note">Manufacturer photos are ALFA 3 product photography, used with permission. The AI cooler is our own vending placement at a Houston property. Images tagged as concepts are renderings. Your placement drawing shows the equipment in your space.</p>
+      <p class="gallery-note">Photos credited to ALFA 3 are used with permission. Zen Lockers is an independent company and is not an authorized ALFA 3 distributor or partner. The AI cooler is our own vending placement at a Houston property. Images tagged as concepts are renderings. Your placement drawing shows the equipment in your space.</p>
     </div>
   </section>
 
@@ -526,14 +523,14 @@
       <div class="lead-product">
         <a class="lead-media" href="parcel-lockers.html">
           <img src="https://www.alfa3.eu/editor/image/banner_pool/22/sestava-amsterdam-alfabox-prime-flex-lite-2-2_filename_22.jpg" alt="alfaBOX outdoor parcel lockers by ALFA 3, mains, solar and battery models" width="2000" height="851" loading="lazy">
-          <span class="lead-tag">Manufacturer photo</span>
+          <span class="lead-tag">Photo: ALFA 3</span>
         </a>
         <div class="lead-body">
           <p class="lead-kicker">Our core product</p>
           <h3>Outdoor parcel lockers for apartment communities</h3>
           <p>Modular alfaBOX banks. Couriers drop packages, residents get a code, and the leasing office stops being a package room.</p>
           <ul class="lead-points">
-            <li>Every carrier delivers into the same bank</li>
+            <li>One bank, not tied to a single carrier</li>
             <li>Mains, solar, or battery powered</li>
             <li>Installed and supported by the same team</li>
           </ul>
@@ -544,6 +541,7 @@
         </div>
       </div>
       <h3 class="also-head">Also available</h3>
+      <p class="gallery-note" style="margin:0 0 14px;">Indoor box, key box, and wardrobe locker photos: ALFA 3.</p>
       <div class="solution-list also">
         <a class="solution-row" href="parcel-lockers.html#townhomes">
           <img src="images/townhome-parcel-locker.png" alt="Compact single-tower outdoor parcel locker with weather canopy for gated townhome communities" width="563" height="657" loading="lazy" style="object-fit:contain;background:#fff;">
@@ -552,19 +550,19 @@
           <span class="solution-go">View townhome locker →</span>
         </a>
         <a class="solution-row" href="indoor-delivery-boxes.html">
-          <img src="Pictures/brand/package-lockers.webp" alt="Concept rendering of a Zen Lockers branded package locker in an apartment lobby" width="518" height="489" loading="lazy">
+          <img src="https://www.alfa3.eu/editor/image/banner_pool/23/sestava-interierove-skrine-h1-3_filename_23.jpg" alt="ALFA 3 indoor delivery boxes in an office reception" width="1897" height="706" loading="lazy">
           <h3>Indoor delivery boxes</h3>
           <p>Electronically locked boxes for lobbies, mail rooms, and offices. Assign them to named people or hand them out on demand.</p>
           <span class="solution-go">View boxes →</span>
         </a>
         <a class="solution-row" href="key-boxes.html">
-          <img src="Pictures/brand/smart-key-lockers.webp" alt="Concept rendering of a Zen Lockers branded smart key locker at a dealership" width="570" height="446" loading="lazy">
+          <img src="https://www.alfa3.eu/editor/image/banner_pool/13/boxy-na-klice-1-h1_filename_13.jpg" alt="ALFA 3 key alfaBOX self-service key station" width="2500" height="725" loading="lazy">
           <h3>Smart key boxes</h3>
           <p>Key drop-off and pickup at any hour with a PIN and a built-in payment terminal, for service shops, rentals, fleets, and property teams.</p>
           <span class="solution-go">View key boxes →</span>
         </a>
         <a class="solution-row" href="wardrobe-lockers.html">
-          <img src="Pictures/brand/smart-wardrobe-lockers.webp" alt="Concept rendering of a Zen Lockers branded smart wardrobe locker in a gym" width="573" height="446" loading="lazy">
+          <img src="https://www.alfa3.eu/editor/image/banner_pool/24/chytre-satny-1-1-h1_filename_24.jpg" alt="ALFA 3 smart wardrobe lockers in a staff changing room" width="2500" height="1426" loading="lazy">
           <h3>Smart wardrobe lockers</h3>
           <p>Staff lockers that open by code, badge, or app. Assign them in a web dashboard, and nobody loses a key again.</p>
           <span class="solution-go">View wardrobes →</span>
@@ -613,7 +611,7 @@
       </div>
       <div class="process-grid">
         <article class="step"><span class="step-no">STEP 1</span><h3>Request a quote</h3><p>Tell us the property type, unit count or daily order volume, and where the lockers would live. We reply within one business day.</p></article>
-        <article class="step"><span class="step-no">STEP 2</span><h3>Measure and plan</h3><p>We visit, measure, check power and network, and recommend a door mix and placement. You get a drawing and a fixed price.</p></article>
+        <article class="step"><span class="step-no">STEP 2</span><h3>Measure and plan</h3><p>We visit, measure, check power and network, and recommend a door mix and placement. You get a drawing and an itemized price.</p></article>
         <article class="step"><span class="step-no">STEP 3</span><h3>Install and onboard</h3><p>Hardware installed, software configured, staff and residents onboarded. We stay until the first packages go in.</p></article>
         <article class="step"><span class="step-no">STEP 4</span><h3>Direct support</h3><p>Service from the installers, not a ticket queue. If a door sticks or a screen goes dark, you call the people who installed it.</p></article>
       </div>
@@ -634,7 +632,7 @@
       <div class="faq-list">
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">Which carriers can deliver into the lockers?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
-          <div class="faq-answer"><p>All of them. The parcel lockers are carrier-agnostic — FedEx, UPS, Amazon, USPS, and food couriers all deliver into the same bank. The recipient gets a one-time code or QR the moment their delivery is placed.</p></div>
+          <div class="faq-answer"><p>The lockers are not tied to one carrier, but each carrier decides whether its drivers deliver into them, and USPS has its own rules for apartment mail. We check this for the carriers that serve your property. The recipient gets a pickup code when their delivery is placed.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">What happens with oversize packages?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
@@ -642,7 +640,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">What does the property need to provide?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
-          <div class="faq-answer"><p>A standard 120V outlet and a network connection — ethernet, Wi-Fi, or cellular all work. We verify power, network, and clearances during the free site walk before you commit to anything.</p></div>
+          <div class="faq-answer"><p>It depends on the model. Prime needs mains power, while Flex and Lite can run on solar or battery. All of them connect over LTE, and Prime can also use Ethernet. The U.S. power version is confirmed before you order, and we check power, network, and clearances during the free site walk.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">Who services the lockers after install?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
